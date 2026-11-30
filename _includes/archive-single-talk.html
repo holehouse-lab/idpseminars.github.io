@@ -38,5 +38,39 @@
     {% if post.date %}<p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
     {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{{post.type}}, {{ post.venue }},  {{post.location}} {% endif %}
     {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>{% endif %}
+
+    {% comment %}
+      List the talk titles under each entry. The titles aren't in the front matter,
+      so they're read from the headings of the rendered talk page:
+
+        - 2021 onwards: "## Season X, episode Y", then one "### Talk title" per talk.
+        - 2020 pages:   one "## Talk title" per talk, followed by "### Dr. Name" and
+                        "#### Position", plus a final "## Time:" heading that's skipped.
+
+      Only the 2020 pages use h4 headings, which is how the two layouts are told apart.
+      Pages with no talk headings (e.g. the 2020 holiday bash) just get no list.
+    {% endcomment %}
+    {% if post.content contains '<h4' %}
+      {% assign talk_title_tag = 'h2' %}
+    {% else %}
+      {% assign talk_title_tag = 'h3' %}
+    {% endif %}
+    {% assign heading_open = '<' | append: talk_title_tag %}
+    {% assign heading_close = '</' | append: talk_title_tag | append: '>' %}
+
+    {% comment %} Everything before the first heading is chunk 0, so the loop starts at 1. {% endcomment %}
+    {% assign heading_chunks = post.content | split: heading_open %}
+    {% capture talk_title_items %}
+      {% for heading_chunk in heading_chunks offset: 1 %}
+        {% comment %} A chunk looks like: id="some-id">Talk title</h3> ...rest of page... {% endcomment %}
+        {% assign heading = heading_chunk | split: heading_close | first %}
+        {% assign heading_attributes = heading | split: '>' | first %}
+        {% assign talk_title = heading | remove_first: heading_attributes | remove_first: '>' | strip %}
+        {% unless talk_title == 'Time:' %}<li>{{ talk_title }}</li>{% endunless %}
+      {% endfor %}
+    {% endcapture %}
+    {% if talk_title_items contains '<li>' %}
+      <ul class="archive__item-talk-titles">{{ talk_title_items }}</ul>
+    {% endif %}
   </article>
 </div>

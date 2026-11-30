@@ -9,6 +9,8 @@ redirect_from:
 
 <img src="{{site.baseurl}}/images/logo.jpg" width="60%">
 	
+<!-- TALK COUNTER: edit the number by hand. Add 2 after each regular seminar. 176 = 85 two-talk seminars (May 2020 - Nov 2026) + the 6 trainee symposium talks from March 2025. -->
+
 ## <span style="color:red">Next IDPSeminar: </span> Zeno & Pritišanac (Dec. 3rd 2026) 
 
 <img src="{{site.baseurl}}/images/speakers/2026/zeno_pritisanac.png" width="100%">
@@ -63,3 +65,5 @@ Seminars will be held on Thursdays at various times (depending on your timezone 
 
 ## Who is this for?
 Our goal is to attract a broad set of speakers to appeal to a necessarily broad audience. A short summary of each speaker's work is provided alongside their talk title. If you are interested in speaking or would like to nominate someone, please contact us at [disordered.protein.seminars@gmail.com](mailto:disordered.protein.seminars@gmail.com)!
+
+<p style="font-size:1.5em;"><span style="color:red"><b>176</b></span> talks and counting since May 2020!</p>
