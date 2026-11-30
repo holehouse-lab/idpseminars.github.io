@@ -9,9 +9,9 @@ redirect_from:
 
 <img src="{{site.baseurl}}/images/logo.jpg" width="60%">
 	
-## <span style="color:red">Next IDPSeminar: </span> Lionnet & DelRosso (Nov. 5th 2026) 
+## <span style="color:red">Next IDPSeminar: </span> Zeno & Pritišanac (Dec. 3rd 2026) 
 
-<img src="{{site.baseurl}}/images/speakers/2026/lionnet_delrosso.png" width="100%">
+<img src="{{site.baseurl}}/images/speakers/2026/zeno_pritisanac.png" width="100%">
 
 # [Sign up here!](https://forms.gle/3yCHeYvuuqLhDgef6)
 
