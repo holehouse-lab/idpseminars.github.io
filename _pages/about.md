@@ -67,3 +67,9 @@ Seminars will be held on Thursdays at various times (depending on your timezone 
 Our goal is to attract a broad set of speakers to appeal to a necessarily broad audience. A short summary of each speaker's work is provided alongside their talk title. If you are interested in speaking or would like to nominate someone, please contact us at [disordered.protein.seminars@gmail.com](mailto:disordered.protein.seminars@gmail.com)!
 
 <p style="font-size:1.5em;"><span style="color:red"><b>176</b></span> talks and counting since May 2020!</p>
+
+---
+
+<img src="{{site.baseurl}}/images/hfsp_logo.jpg" alt="Human Frontier Science Program (HFSP) logo" width="180">
+
+<p style="font-size:0.8em;">IDPSeminars is partially funded by HFSP under grant RGP0015/2022</p>
