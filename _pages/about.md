@@ -66,7 +66,7 @@ Seminars will be held on Thursdays at various times (depending on your timezone 
 ## Who is this for?
 Our goal is to attract a broad set of speakers to appeal to a necessarily broad audience. A short summary of each speaker's work is provided alongside their talk title. If you are interested in speaking or would like to nominate someone, please contact us at [disordered.protein.seminars@gmail.com](mailto:disordered.protein.seminars@gmail.com)!
 
-<p style="font-size:1.5em;"><span style="color:red"><b>176</b></span> talks and counting since May 2020!</p>
+<p style="font-size:1.5em;"><span style="color:red"><b>178</b></span> talks and counting since May 2020! (last updated 2026-12-04)</p>
 
 ---
 
